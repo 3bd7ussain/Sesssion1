@@ -1,0 +1,23 @@
+﻿@model Category
+
+<form method="post" action="/categories/edit">
+    <input type="hidden" name="id" value="@Model.Id" />
+
+    <div class="mb-3">
+        <label for="cName" class="form-label">Category Name</label>
+        <input type="text" name="name" value="@Model.Name" class="form-control" id="cName">
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label for="cDesc" class="form-label">Category Description</label>
+        <input type="text" name="description" value="@Model.Description" class="form-control" id="cDesc">
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save Changes</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

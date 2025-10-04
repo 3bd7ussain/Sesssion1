@@ -29,9 +29,14 @@ namespace Sesssion1.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
-                    b.Property<string>("Name")
+                    b.Property<string>("Description")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(15)
+                        .HasColumnType("nvarchar(15)");
 
                     b.HasKey("Id");
 
@@ -41,17 +46,20 @@ namespace Sesssion1.Migrations
                         new
                         {
                             Id = 1,
-                            Name = "Category 1"
+                            Description = "this is category 1",
+                            Name = "Cate1"
                         },
                         new
                         {
                             Id = 2,
-                            Name = "Category 2"
+                            Description = "this is category 2",
+                            Name = "Cate2"
                         },
                         new
                         {
                             Id = 3,
-                            Name = "Category 3"
+                            Description = "this is category 3",
+                            Name = "Cate3"
                         });
                 });
 #pragma warning restore 612, 618

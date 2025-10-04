@@ -1,18 +1,31 @@
 ﻿<!DOCTYPE html>
 <html>
+    <head>
+        </head>
 <body>
-    <h1>View all Eng</h1>
-    <table>
-        <tbody>
+    <h1>View all Categories</h1>
+
+    <a href="/categories/create">Create</a>
+
+    <ul>
+        
             @foreach (var item in Model)
             {
-                <tr>
-                    <td>
-                        <a href="/categories/details/@item.Id">@item.Name</a>
-                    </td>
-                </tr>
-            }
-        </tbody>
-    </table>
+                <li>@item.Id</li>
+               
+            <li>
+                @item.Name
+            </li>
+               <li>@item.Description
+               
+              
+            
+              
+                <a href=" /categories/details/ @item.Id" class=" btn btn-outline-info">Details</a>
+                <a href=" /categories/delete/ @item.Id" class=" btn btn-outline-danger">Delete</a>
+                <a href=" /categories/edit/ @item.Id" class=" btn btn-outline-warning">Edit</a>
+          </li>
+        }
+       
 </body>
 </html>

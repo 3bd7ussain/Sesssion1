@@ -17,9 +17,9 @@ namespace Sesssion1.Data
         {
             base.OnModelCreating(modelBuilder);
             modelBuilder.Entity<Category>().HasData(
-                new Category { Id = 1, Name = "Category 1" },
-                new Category { Id = 2, Name = "Category 2" },
-                new Category { Id = 3, Name = "Category 3" }
+                new Category { Id = 1, Name = "Cate1", Description= "this is category 1" },
+                new Category { Id = 2, Name = "Cate2", Description = "this is category 2" },
+                new Category { Id = 3, Name = "Cate3", Description = "this is category 3" }
                 );
         }
     }
